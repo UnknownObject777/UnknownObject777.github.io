@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chenhao Cui · 崔晨灏</title>
-  <meta name="description" content="Chenhao Cui 的个人主页 — AI Agent、移动端智能体与本地优先的 AI 应用。">
+  <meta name="description" content="Chenhao Cui 的个人主页 — Agentic AI 网关、Coding Harness、无头浏览器 QA 与本地优先的 AI 工作台。">
   <style>
     :root {
       --paper: #f6f4ee;
@@ -148,6 +148,7 @@
     <nav class="top">
       <a href="#directions">方向</a>
       <a href="#projects">项目</a>
+      <a href="#opensource">贡献</a>
       <a href="#stars">Star</a>
       <a href="#activity">动态</a>
       <a href="https://github.com/UnknownObject777" target="_blank" rel="noopener">GitHub ↗</a>
@@ -158,8 +159,8 @@
     <span class="kicker">Personal Homepage — Shenzhen, 2026</span>
     <h1>崔晨灏<br><em>Chenhao Cui</em></h1>
     <p class="bio">
-      深圳大学研究生。做 AI Agent 相关的工具：编程 harness 与终端界面、
-      手机自动化，以及本地优先的桌面应用。
+      深圳大学研究生。专注于 Agentic AI 基础设施与本地优先工具：双平面 AI 网关、
+      编程 harness 看门狗、无头浏览器 QA，以及可回滚的桌面工作台。
     </p>
     <div class="meta">
       <span>深圳大学</span><span class="sep">/</span>
@@ -179,18 +180,18 @@
       <ol class="entries">
         <li>
           <span class="no">a.</span>
-          <h3>AI Agent 与 Coding Harness</h3>
-          <p>AI 编程助手、harness 与 TUI 工具链、Agent Skills 生态——让 AI 写代码这件事确定、可复现。</p>
+          <h3>AI Agent 基础设施与 Harness</h3>
+          <p>双平面 MCP/LLM 网关、防静默与防跑偏看门狗、CLI/TUI harness 与可复用 Agent Skills——让 AI 编程与协作确定、可观测、可复现。</p>
         </li>
         <li>
           <span class="no">b.</span>
-          <h3>移动端智能体</h3>
-          <p>用视觉语言模型驱动 Android 设备，把一句自然语言变成手机上的真实操作。</p>
+          <h3>自动化 UI QA 与移动端智能体</h3>
+          <p>无头浏览器 DOM / i18n 探针与视口标注验收，以及用视觉语言模型驱动 Android 设备的真实操作。</p>
         </li>
         <li>
           <span class="no">c.</span>
           <h3>本地优先的 AI 应用</h3>
-          <p>文档排版、桌面工作台。数据不出本机，每一步可回滚。</p>
+          <p>学术配图库、声明式 Office 排版工作台与心流保护微休息插件。数据不出本机，每一步可回滚。</p>
         </li>
       </ol>
     </section>
@@ -202,32 +203,87 @@
         <span class="note">Projects</span>
       </div>
       <div class="idx">
+        <a class="idx-row" href="https://github.com/UnknownObject777/ratatoskr" target="_blank" rel="noopener">
+          <span class="name">ratatoskr</span>
+          <span class="desc">双平面 Agentic AI 网关（Axum/Tokio）：MCP 控制面、脱敏 LLM 代理、Thin Kanban 与双语控制台</span>
+          <span class="meta">Rust · Apache-2.0</span>
+        </a>
+        <a class="idx-row" href="https://github.com/UnknownObject777/agy-anti-drift" target="_blank" rel="noopener">
+          <span class="name">agy-anti-drift</span>
+          <span class="desc">Google Antigravity CLI 看门狗插件：分级循环熔断、证伪提示、EOF 重试 statusLine 与 A/B 基准</span>
+          <span class="meta">Python · MIT</span>
+        </a>
+        <a class="idx-row" href="https://github.com/UnknownObject777/gstack-ui-qa" target="_blank" rel="noopener">
+          <span class="name">gstack-ui-qa</span>
+          <span class="desc">无头浏览器 UI QA harness：DOM / i18n 确定性探针、视口标注截图与 A/B Token 遥测</span>
+          <span class="meta">JavaScript · MIT</span>
+        </a>
+        <a class="idx-row" href="https://github.com/UnknownObject777/smart-microbreak" target="_blank" rel="noopener">
+          <span class="name">smart-microbreak</span>
+          <span class="desc">面向 Antigravity、Claude Code、Codex、Pi 与 DSH 的多智能体智能微休息与心流保护插件</span>
+          <span class="meta">Python · MIT</span>
+        </a>
+        <a class="idx-row" href="https://github.com/UnknownObject777/academic-visual-library" target="_blank" rel="noopener">
+          <span class="name">academic-visual-library</span>
+          <span class="desc">多模态优先的学术配图库：参考驱动绘图、可编辑神经网络模块、draw.io / PPT 模板与 SVG 资产</span>
+          <span class="meta">Python · MIT</span>
+        </a>
         <a class="idx-row" href="https://github.com/UnknownObject777/paiban-studio" target="_blank" rel="noopener">
           <span class="name">paiban-studio</span>
-          <span class="desc">AI 驱动的 Office 排版本地工作台：LLM 只产出声明式排版命令，全程本地、可回滚</span>
+          <span class="desc">AI 驱动的 Office 排版本地工作台：LLM 只产出声明式排版命令，全程本地、版本链可回滚</span>
           <span class="meta">TypeScript</span>
+        </a>
+        <a class="idx-row" href="https://github.com/UnknownObject777/system-design-notes-zh" target="_blank" rel="noopener">
+          <span class="name">system-design-notes-zh</span>
+          <span class="desc">《System Design Interview》Vol 1 &amp; 2 系统设计面试笔记简体中文完整版</span>
+          <span class="meta">HTML</span>
         </a>
         <a class="idx-row" href="https://github.com/UnknownObject777/chenhao-skills" target="_blank" rel="noopener">
           <span class="name">chenhao-skills</span>
           <span class="desc">自研 Agent Skills 集合：代码审查、文档同步、推送前检查等工程化工作流</span>
-          <span class="meta">Python</span>
+          <span class="meta">Skills</span>
         </a>
-        <a class="idx-row" href="https://github.com/UnknownObject777/cchenhao-coding-tui" target="_blank" rel="noopener">
-          <span class="name">cchenhao-coding-tui</span>
-          <span class="desc">Coding agent TUI 实验，探索终端里的 AI 编程交互</span>
-          <span class="meta">TypeScript</span>
+      </div>
+    </section>
+
+    <section id="opensource">
+      <div class="sec-head">
+        <span class="no">03</span>
+        <h2>开源收录与贡献</h2>
+        <span class="note">Merged</span>
+      </div>
+      <div class="idx">
+        <a class="idx-row" href="https://github.com/biTQ-m/awesome-antigravity-plugins/pull/250" target="_blank" rel="noopener">
+          <span class="name">awesome-antigravity-plugins</span>
+          <span class="desc">收录 agy-anti-drift 至 Task monitoring</span>
+          <span class="meta">PR #250 · <b>2026-12-31</b></span>
         </a>
-        <a class="idx-row" href="https://github.com/UnknownObject777/ai-fitness-agent" target="_blank" rel="noopener">
-          <span class="name">ai-fitness-agent</span>
-          <span class="desc">AI 健身助手，把训练计划交给大模型来管</span>
-          <span class="meta">Python</span>
+        <a class="idx-row" href="https://github.com/kailiu42/awesome-coding-agents/pull/212" target="_blank" rel="noopener">
+          <span class="name">awesome-coding-agents</span>
+          <span class="desc">收录 agy-anti-drift 至 CLI Agent Helpers</span>
+          <span class="meta">PR #212 · <b>2026-12-31</b></span>
+        </a>
+        <a class="idx-row" href="https://github.com/up-for-grabs/up-for-grabs.net/pull/6968" target="_blank" rel="noopener">
+          <span class="name">up-for-grabs.net</span>
+          <span class="desc">收录 ratatoskr 新手友好任务清单</span>
+          <span class="meta">PR #6968 · <b>2026-12-30</b></span>
+        </a>
+        <a class="idx-row" href="https://github.com/up-for-grabs/up-for-grabs.net/pull/6966" target="_blank" rel="noopener">
+          <span class="name">up-for-grabs.net</span>
+          <span class="desc">收录 agy-anti-drift 新手友好任务清单</span>
+          <span class="meta">PR #6966 · <b>2026-12-30</b></span>
+        </a>
+        <a class="idx-row" href="https://github.com/clusterzx/paperless-ai/pull/1191" target="_blank" rel="noopener">
+          <span class="name">clusterzx/paperless-ai</span>
+          <span class="desc">fix(backup): 在备份与恢复流程中校验 SQLite 数据库完整性</span>
+          <span class="meta">PR #1191 · <b>2026-12-28</b></span>
         </a>
       </div>
     </section>
 
     <section id="stars">
       <div class="sec-head">
-        <span class="no">03</span>
+        <span class="no">04</span>
         <h2>最近 Star</h2>
         <span class="note">Updated daily</span>
       </div>
@@ -236,7 +292,7 @@
   <a class="idx-row" href="https://github.com/ibelick/skills" target="_blank" rel="noopener">
     <span class="name">ibelick/skills</span>
     <span class="desc">Making things with agents.</span>
-    <span class="meta">JavaScript · <b>★ 3,916</b></span>
+    <span class="meta">JavaScript · <b>★ 3,918</b></span>
   </a>
   <a class="idx-row" href="https://github.com/bug0inc/qa-agent" target="_blank" rel="noopener">
     <span class="name">bug0inc/qa-agent</span>
@@ -246,37 +302,37 @@
   <a class="idx-row" href="https://github.com/lewislulu/html-ppt-skill" target="_blank" rel="noopener">
     <span class="name">lewislulu/html-ppt-skill</span>
     <span class="desc">HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations</span>
-    <span class="meta">HTML · <b>★ 9,589</b></span>
+    <span class="meta">HTML · <b>★ 9,591</b></span>
   </a>
   <a class="idx-row" href="https://github.com/FlashML-org/FreeVideo" target="_blank" rel="noopener">
     <span class="name">FlashML-org/FreeVideo</span>
     <span class="desc">Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.</span>
-    <span class="meta">Python · <b>★ 6,819</b></span>
+    <span class="meta">Python · <b>★ 6,821</b></span>
   </a>
   <a class="idx-row" href="https://github.com/simplexai-labs/linger" target="_blank" rel="noopener">
     <span class="name">simplexai-labs/linger</span>
     <span class="desc">Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.</span>
-    <span class="meta">TypeScript · <b>★ 7,554</b></span>
+    <span class="meta">TypeScript · <b>★ 7,555</b></span>
   </a>
   <a class="idx-row" href="https://github.com/XiaoYouChR/Ghost-Downloader-3" target="_blank" rel="noopener">
     <span class="name">XiaoYouChR/Ghost-Downloader-3</span>
     <span class="desc">The only downloader you need. 下载器的集大成者。</span>
-    <span class="meta">Python · <b>★ 26,692</b></span>
+    <span class="meta">Python · <b>★ 26,697</b></span>
   </a>
   <a class="idx-row" href="https://github.com/android/skills" target="_blank" rel="noopener">
     <span class="name">android/skills</span>
     <span class="desc"></span>
-    <span class="meta">Kotlin · <b>★ 11,240</b></span>
+    <span class="meta">Kotlin · <b>★ 11,241</b></span>
   </a>
   <a class="idx-row" href="https://github.com/lixiaoxiao9888-create/manju-laoli-skill" target="_blank" rel="noopener">
     <span class="name">lixiaoxiao9888-create/manju-laoli-skill</span>
     <span class="desc">漫剧老李 AIGC 短剧全流程工业化 Skill V9.5.25｜动态精简指令编译 × 9 条烧钱 P0 硬门禁 × Seedance 2.6/2.5/2.0 全通跑 × 制片级迷你工作台（3D 白模预检 / Range 点播 / 一键高光 / 剪映字幕轨）｜2.0 防翻车四铁律 C20p~C20s · 55 份规则库 · 机检 C1~C41 · 11 项总检全绿</span>
-    <span class="meta">Python · <b>★ 4,285</b></span>
+    <span class="meta">Python · <b>★ 4,286</b></span>
   </a>
   <a class="idx-row" href="https://github.com/anhao/ai-pose-gallery-zh" target="_blank" rel="noopener">
     <span class="name">anhao/ai-pose-gallery-zh</span>
     <span class="desc">Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)</span>
-    <span class="meta">TypeScript · <b>★ 13,484</b></span>
+    <span class="meta">TypeScript · <b>★ 13,509</b></span>
   </a>
   <a class="idx-row" href="https://github.com/xuchonglang/investing-for-beginners" target="_blank" rel="noopener">
     <span class="name">xuchonglang/investing-for-beginners</span>
@@ -289,32 +345,12 @@
 
     <section id="activity">
       <div class="sec-head">
-        <span class="no">04</span>
-        <h2>最近的提交动态</h2>
+        <span class="no">05</span>
+        <h2>最近的原创仓库</h2>
         <span class="note">Updated daily</span>
       </div>
       <!-- REPOS:START -->
 <div class="idx">
-  <a class="idx-row" href="https://github.com/UnknownObject777/UnknownObject777" target="_blank" rel="noopener">
-    <span class="name">UnknownObject777</span>
-    <span class="desc"></span>
-    <span class="meta">Python · <b>2026-12-31</b></span>
-  </a>
-  <a class="idx-row" href="https://github.com/UnknownObject777/open-design" target="_blank" rel="noopener">
-    <span class="name">open-design</span>
-    <span class="desc">🎨 Best DeepSeek Harness Design Plugin. The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes the design engine: prototypes, landing pages, dashboards, slides, images &amp; video — real files, HTML/PDF/PPTX/MP4 export. 🤖 Claude Code / Codex / Cursor / DeepSeek Harness / OpenCode &amp; 20+ CLIs via BYOK.</span>
-    <span class="meta">— · <b>2026-12-31</b></span>
-  </a>
-  <a class="idx-row" href="https://github.com/UnknownObject777/deer-flow" target="_blank" rel="noopener">
-    <span class="name">deer-flow</span>
-    <span class="desc">An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.</span>
-    <span class="meta">— · <b>2026-12-31</b></span>
-  </a>
-  <a class="idx-row" href="https://github.com/UnknownObject777/WeKnora" target="_blank" rel="noopener">
-    <span class="name">WeKnora</span>
-    <span class="desc">Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.</span>
-    <span class="meta">— · <b>2026-12-31</b></span>
-  </a>
   <a class="idx-row" href="https://github.com/UnknownObject777/gstack-ui-qa" target="_blank" rel="noopener">
     <span class="name">gstack-ui-qa</span>
     <span class="desc">Isolated headless browser UI QA harness on gstack browse with DOM/i18n probes, annotated screenshots, A/B telemetry, and multi-agent roadmap.</span>
@@ -330,10 +366,30 @@
     <span class="desc">Anti-silence &amp; anti-drift watchdog plugin for Google Antigravity (AGY): graduated loop breakers, PreInvocation falsification nudges, EOF-retry statusLine, and A/B eval harness</span>
     <span class="meta">Python · <b>2026-12-30</b></span>
   </a>
-  <a class="idx-row" href="https://github.com/UnknownObject777/up-for-grabs.net" target="_blank" rel="noopener">
-    <span class="name">up-for-grabs.net</span>
-    <span class="desc">This is a list of projects which have curated tasks specifically for new contributors. These issues are a great way to get started with a project, or to help share the load of working on open source projects. Jump in!</span>
-    <span class="meta">— · <b>2026-12-30</b></span>
+  <a class="idx-row" href="https://github.com/UnknownObject777/smart-microbreak" target="_blank" rel="noopener">
+    <span class="name">smart-microbreak</span>
+    <span class="desc">Multi-agent smart micro-break &amp; flow-protected anti-sedentary plugin for Antigravity, Claude Code, Codex, Pi, and DSH (dsh-go)</span>
+    <span class="meta">Python · <b>2026-12-29</b></span>
+  </a>
+  <a class="idx-row" href="https://github.com/UnknownObject777/chenhao-skills" target="_blank" rel="noopener">
+    <span class="name">chenhao-skills</span>
+    <span class="desc"></span>
+    <span class="meta">HTML · <b>2026-12-11</b></span>
+  </a>
+  <a class="idx-row" href="https://github.com/UnknownObject777/agy-commander" target="_blank" rel="noopener">
+    <span class="name">agy-commander</span>
+    <span class="desc">Use Antigravity as the commander to delegate work to Claude Code and Codex.</span>
+    <span class="meta">— · <b>2026-12-02</b></span>
+  </a>
+  <a class="idx-row" href="https://github.com/UnknownObject777/academic-visual-library" target="_blank" rel="noopener">
+    <span class="name">academic-visual-library</span>
+    <span class="desc">Multimodal-first academic figures for Codex: reference-led drawing, editable neural modules, draw.io/PPT templates and SVG assets. Inspired by academic-figure-skills.</span>
+    <span class="meta">Python · <b>2026-10-24</b></span>
+  </a>
+  <a class="idx-row" href="https://github.com/UnknownObject777/system-design-notes-zh" target="_blank" rel="noopener">
+    <span class="name">system-design-notes-zh</span>
+    <span class="desc">System Design Interview notes (Vol 1 &amp; 2), fully translated into Simplified Chinese. 系统设计面试笔记中文版。</span>
+    <span class="meta">HTML · <b>2026-10-09</b></span>
   </a>
 </div>
 <!-- REPOS:END -->
@@ -344,7 +400,7 @@
   <footer>
     <span>© 2026 Chenhao Cui · GitHub Pages</span>
     <!-- UPDATED:START -->
-<span>last updated 2026-12-31 06:55 UTC · auto-generated by <a href="https://github.com/UnknownObject777/UnknownObject777.github.io/actions">GitHub Actions</a></span>
+<span>last updated 2026-12-31 08:06 UTC · auto-generated by <a href="https://github.com/UnknownObject777/UnknownObject777.github.io/actions">GitHub Actions</a></span>
 <!-- UPDATED:END -->
   </footer>
 

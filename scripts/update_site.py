@@ -66,9 +66,16 @@ def render_stars():
 
 
 def render_repos():
-    repos = gh_api(f"/users/{USER}/repos?sort=pushed&per_page={REPOS_LIMIT}")
+    repos = gh_api(f"/users/{USER}/repos?type=owner&sort=pushed&per_page=40")
+    own = [
+        repo
+        for repo in repos
+        if not repo.get("fork")
+        and not repo.get("archived")
+        and repo["name"] not in (USER, f"{USER}.github.io")
+    ][:REPOS_LIMIT]
     rows = ['<div class="idx">']
-    for repo in repos:
+    for repo in own:
         desc = esc(repo.get("description"))
         lang = esc(repo.get("language")) or "—"
         pushed = repo["pushed_at"][:10]
